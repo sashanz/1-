@@ -1,0 +1,33 @@
+local supportedGameScripts = {
+    [301549746] = function() -- Counter Blox
+    loadstring(game:HttpGet('https://raw.githubusercontent.com/sashanz/dadadawd/refs/heads/main/wd'))()
+        while true do
+            wait(1)
+            print("Counter Blox script is running")
+        end
+    end,
+    [286090429] = function() -- Arsenal
+    loadstring(game:HttpGet('https://raw.githubusercontent.com/sashanz/312-/refs/heads/main/2%D0%B2%D1%86'))()
+        while true do
+            wait(1)
+        end
+    end,
+    [75847736999403] = function() -- Counter blox sourse
+     loadstring(game:HttpGet('https://raw.githubusercontent.com/sashanz/dadadawd/refs/heads/main/wd'))()
+        while true do
+            wait(1)
+        end
+    end,
+    [987654321] = function() -- Новая игра (замени ID)
+        while true do
+            wait(1)
+        end
+    end
+}
+local currentPlaceId = game.PlaceId
+if supportedGameScripts[currentPlaceId] then
+    supportedGameScripts[currentPlaceId]()
+elsep
+    warn("This game is not supported.")
+    game.Players.LocalPlayer:Kick("This game is not supported.")
+end
